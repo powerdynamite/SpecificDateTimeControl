@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+
+    <data name="Control_Name" xml:space="preserve"><value>Specific Date Picker</value></data>
+  <data name="Control_Desc" xml:space="preserve"><value>Date and time picker that never fills in a default time: the user must enter the time. Optional earliest and latest dates. Revamp of the Specific Date Picker by Roger Hill.</value></data>
+  <data name="Value_Name" xml:space="preserve"><value>Date and time field</value></data>
+  <data name="Value_Desc" xml:space="preserve"><value>A Date and Time column (date and time format).</value></data>
+  <data name="Min_Name" xml:space="preserve"><value>Earliest date</value></data>
+  <data name="Min_Desc" xml:space="preserve"><value>Earliest date and time allowed: an ISO date such as 2025-01-31, a date and time such as 2025-01-31T09:00, or a number of days from now such as -7 or 0 (now). Leave empty for no limit.</value></data>
+  <data name="Max_Name" xml:space="preserve"><value>Latest date</value></data>
+  <data name="Max_Desc" xml:space="preserve"><value>Latest date and time allowed, in the same formats. A date on its own allows the whole of that day. Leave empty for no limit.</value></data>
+  <data name="Step_Name" xml:space="preserve"><value>Time step (minutes)</value></data>
+  <data name="Step_Desc" xml:space="preserve"><value>Only allow times on this step, for example 15 for :00, :15, :30 and :45. Leave empty for any minute.</value></data>
+  <data name="Appearance_Name" xml:space="preserve"><value>Appearance</value></data>
+  <data name="Appearance_Desc" xml:space="preserve"><value>Input style. Filled darker matches modern model-driven forms; Outline suits canvas apps.</value></data>
+  <data name="Appearance_FilledDarker" xml:space="preserve"><value>Filled darker (model-driven forms)</value></data>
+  <data name="Appearance_Outline" xml:space="preserve"><value>Outline</value></data>
+  <data name="Appearance_Underline" xml:space="preserve"><value>Underline</value></data>
+  <data name="Appearance_FilledLighter" xml:space="preserve"><value>Filled lighter</value></data>
+  <data name="Aria_Date" xml:space="preserve"><value>Date</value></data>
+  <data name="Aria_Time" xml:space="preserve"><value>Time</value></data>
+  <data name="Error_NeedTime" xml:space="preserve"><value>Enter a time as well. The date isn't saved until it has a time.</value></data>
+  <data name="Error_NeedDate" xml:space="preserve"><value>Enter a date as well. The time isn't saved until it has a date.</value></data>
+  <data name="Error_Before" xml:space="preserve"><value>Enter a date and time on or after {0}.</value></data>
+  <data name="Error_After" xml:space="preserve"><value>Enter a date and time on or before {0}.</value></data>
+  <data name="Error_Step" xml:space="preserve"><value>Enter a time in steps of {0} minutes.</value></data>
+  <data name="Hint_Between" xml:space="preserve"><value>Between {0} and {1}</value></data>
+  <data name="Hint_From" xml:space="preserve"><value>On or after {0}</value></data>
+  <data name="Hint_Until" xml:space="preserve"><value>On or before {0}</value></data>
+</root>
